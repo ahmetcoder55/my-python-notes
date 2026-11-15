@@ -1,0 +1,10 @@
+# Auto detect text files and perform LF normalization
+* text=auto eol=lf
+
+# Python source files
+*.py text eol=lf linguist-language=Python
+
+# Documentation & Config
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
